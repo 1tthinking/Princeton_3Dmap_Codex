@@ -24,8 +24,14 @@ Use a recent desktop browser with WebGL 2 and hardware acceleration. The first v
 
 ## Web build
 
-This repository hosts the playable Unity WebGL export. The loader verifies each file before starting. GitHub Pages serves the root of the main branch. For a local copy, run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository and open [localhost](http://localhost:8000/).
+This repository hosts the playable Unity WebGL export. The loader verifies each file before starting. The manual **Publish Princeton Walk** workflow deploys the tested game from the main branch to GitHub Pages. For a local copy, run `python3 -m http.server 8000 --bind 127.0.0.1` in the repository and open [localhost](http://localhost:8000/).
 
 ## Map credits
 
 This is an unofficial exploration game. Buildings, landscaping, routes and access are approximate. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The [campus](map/campus.json), [district](map/district.json) and [fixture](map/fixtures.json) extracts and derived map databases are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+The derived [building envelopes](map/envelopes.json) and [roof measurements](map/rooflines.json) use the same Open Database License. Coordinates are in metres relative to 40.3487° N, 74.6592° W, on a local grid rotated 19.7°.
+
+- Relative building and terrain heights draw on [2015 Delaware Valley Regional Planning Commission LiDAR via NOAA](https://www.fisheries.noaa.gov/inport/item/60138).
+- Roof colors, paving and landscaping draw on the State of New Jersey Office of Information Technology, Office of GIS [2025 aerial survey](https://www.nj.gov/njgin/edata/imagery/). NJOGIS has no responsibility for errors in this game.
+- Tree locations and heights use estimates derived from Meta and World Resources Institute (WRI), 2026, [High Resolution Canopy Height Maps, version 2](https://registry.opendata.aws/dataforgood-fb-forestsv2/). Source imagery © 2016 [Vantor](https://vantor.com). The [derived tree crowns](map/canopy.json) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The data were cropped to the area, smoothed, sampled for likely crown peaks and spans, and converted to the game's coordinate system.
