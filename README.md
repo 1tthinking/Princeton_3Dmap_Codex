@@ -2,14 +2,18 @@
 
 **[Play Princeton Walk in your browser](https://1tthinking.github.io/Princeton_3Dmap_Codex/)**
 
+If the site is unavailable, [download the 15 KB browser launcher](https://github.com/1tthinking/Princeton_3Dmap_Codex/raw/main/Princeton-Walk.zip), unzip it and open **Princeton Walk Online.html**. It loads the game directly from this repository and needs an internet connection.
+
 Explore a 3D interpretation of Princeton in autumn. Start at Alexander Hall, walk through Blair Arch or fly above the trees to find Lake Carnegie.
 
 ![Alexander Hall in the game](alexander.jpg)
 
-Use a recent desktop browser with WebGL 2 and hardware acceleration. The first visit downloads about 378 MB. The game can reuse unchanged files on the next visit if your browser allows storage.
+Use a recent desktop browser with WebGL 2 and hardware acceleration. The first visit downloads about 394 MB. The game can reuse unchanged files on the next visit if your browser allows storage.
 
 | Action | Controls |
 | --- | --- |
+| Go to a spot on foot | Click the ground. Click again to change direction. Drag to look around. |
+| Stop a mouse walk | Click Stop, press Escape or take over with W A S D. |
 | Move, jump | W A S D, Space |
 | Toggle walking or running | Tap Shift. Running is the default. |
 | Look and zoom | Drag, scroll |
