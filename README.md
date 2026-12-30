@@ -8,7 +8,7 @@ Explore a 3D interpretation of Princeton in autumn. Start at Alexander Hall, wal
 
 ![Alexander Hall in the game](alexander.jpg)
 
-Use a recent desktop browser with WebGL 2 and hardware acceleration. The first visit downloads about 394 MB. The game can reuse unchanged files on the next visit if your browser allows storage.
+Use a recent desktop browser with WebGL 2 and hardware acceleration. The first visit downloads about 296 MB. The game can reuse unchanged files on the next visit if your browser allows storage.
 
 | Action | Controls |
 | --- | --- |
@@ -22,9 +22,14 @@ Use a recent desktop browser with WebGL 2 and hardware acceleration. The first v
 | Fly or return to the ground | F |
 | Map and search | M, then / |
 | Travel or pin a route | Enter or Shift + Enter |
-| Inspect Alexander Hall | V near the hall |
+| Inspect a building from the ground or air | Press V, then click the building. |
+| View another side or the roof | Left or Right arrow |
+| Orbit, zoom and pan | Drag to orbit, scroll to zoom and right-drag to pan when zoomed in. |
+| Return to the same spot | V or Esc |
 | Change the light | L |
 | Controls or hide interface | C or H |
+
+When you press V, move the pointer over a building to see its name before clicking. If two buildings overlap, press F and choose the roof from above. Use Space to reset a view. Alexander Hall also has eight close studies and a B key comparison with the earlier model.
 
 ## Web build
 
